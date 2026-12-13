@@ -1,0 +1,16 @@
+header {
+    text-align: center;
+    background-color: #7dba84;
+    width: 400px;
+    font-size: 16px;
+    margin: 0 auto;
+    font-family:'Courier New', Courier, monospace;
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: inline-block;
+    display: flex;
+}
+
+#answer {
+    color: #000;
+}

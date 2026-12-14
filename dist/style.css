@@ -1,7 +1,7 @@
 header {
     text-align: center;
     background-color: #7dba84;
-    width: 400px;
+    width: 900px;
     font-size: 16px;
     margin: 0 auto;
     font-family:'Courier New', Courier, monospace;
@@ -9,4 +9,36 @@ header {
     border-radius: 20px;
     display: inline-block;
     display: flex;
+    margin-bottom: 10px;
 }
+
+#ask input{
+    width: 250px;
+    padding: 10px;
+    font-size: 20px;
+    border-radius: 4px;
+    text-align: center;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+
+#ask {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+
+#calculate-btn {
+    display: flex;
+    display: inline-block;
+    display: flex;
+    margin: 0 auto;
+    margin-bottom: 10px;
+}
+
+#answer {
+    text-align: center;
+    color: #000;
+}
+

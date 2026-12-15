@@ -18,6 +18,17 @@ document.getElementById("calculate-btn").addEventListener("click", function(){
    } else {
       category = "very fat";
    }
-   answer.innerText = category;
+   answer.innerText = category
 
 });
+
+function history(){
+   const data = []
+
+   const hiss = document.getElementById(hiss)
+   if (category) {
+      data.push(category)
+      hiss.innerText = data
+   }
+   
+}

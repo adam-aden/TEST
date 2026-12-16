@@ -13,7 +13,7 @@ header {
 }
 
 #ask input{
-    width: 250px;
+    width: 280px;
     padding: 10px;
     font-size: 20px;
     border-radius: 4px;
@@ -23,7 +23,7 @@ header {
 #ask {
     justify-content: center;
     display: flex;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
 }
 
 #calculate-btn {
@@ -31,16 +31,20 @@ header {
     display: inline-block;
     display: flex;
     margin: 0 auto;
-    margin-bottom: 10px;
+    margin-bottom: 16px;
 }
 
 #answer {
     text-align: center;
-    font-size: 20px;
+    font-size: 40px;
+    font-family: 'Courier New', Courier, monospace;
     color: #000;
+    margin-bottom: 23px;
 }
 
 #hist {
     color: #000;
+    text-align: center;
+    font-size: 19px;
 }
 

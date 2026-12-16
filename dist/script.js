@@ -1,11 +1,12 @@
 const weightInput = document.getElementById("weight");
 const heightInput = document.getElementById("height");
+const data = [];
 
 document.getElementById("calculate-btn").addEventListener("click", function(){
    const weight = parseFloat(weightInput.value);
    const height = parseFloat(heightInput.value);
    const answer = document.getElementById("answer");
-
+   
    const heighttotal = height / 100;
    const total = weight / (heighttotal * heighttotal);
    let category = "";
@@ -19,16 +20,22 @@ document.getElementById("calculate-btn").addEventListener("click", function(){
       category = "very fat";
    }
    answer.innerText = category
+   const hist = function history(category){
+      return hist
+   }
 
 });
 
-function history(){
-   const data = []
+function history(category){
+      data.push({
+         total 
+         category
+      });
+      hist.innerText = "";
 
-   const hiss = document.getElementById(hiss)
-   if (category) {
-      data.push(category)
-      hiss.innerText = data
-   }
-   
+      data.forEach(function (item, index){
+         const li = document.createElement("li");
+         li.innerText = '${index + 1}: '
+      });
+
 }

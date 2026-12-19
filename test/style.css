@@ -1,27 +1,42 @@
 #wellcome {
     text-align: center;
+    background-color: #7dba84;
+    width: 900px;
+    font-size: 16px;
     margin: 0 auto;
-    padding: 3px;
-    color: #565ca5;
-    font-size: 28px;
-    margin-bottom: 10px
+    font-family:'Courier New', Courier, monospace;
+    padding: 10px 20px;
+    border-radius: 20px;
+    display: inline-block;
+    display: flex;
+    margin-bottom: 10px;
 }
 
 #ask input {
-    width: 280px;
-    text-align: center;
+    width: 180px;
     border-radius: 4px;
     padding: 10px;
     font-size: 20px;
+    text-align: center;
 }
 
 #ask {
     justify-content: center;
     display: flex;
+    margin-bottom: 23px;
+}
+
+#calculate_btn {
+    display: flex;
+    display: inline-block;
+    display: flex;
+    margin: 0 auto;
+    margin-bottom: 20px;
 }
 
 #answer {
     text-align: center;
     font-family: 'Courier New', Courier, monospace;
     font-size: 30px;
+    margin-bottom: 30px;
 }

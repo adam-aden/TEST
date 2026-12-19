@@ -1,14 +1,13 @@
-const weightInput = document.getElemantById("weight");
-const heightInput = document.getElemantById("height");
-const answer = document.getElementById("answer");
+const weightInput = document.getElementById("weight");
+const heightInput = document.getElementById("height");
 
 document.getElementById("calculate_btn").addEventListener("click", function(){
     const weight = parseFloat(weightInput.value);
     const height = parseFloat(heightInput.value);
     const answer = document.getElementById("answer");
 
-    heighttotal = height / 100;
-    bmi = heighttotal / (weight * weight);
+    const heighttotal = height / 100;
+    const bmi = weight / (heighttotal * heighttotal);
     let category = "";
     if (bmi < 18.5) {
         category = "ผอมแห้ง";
